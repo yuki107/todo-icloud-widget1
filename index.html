@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Todo</title>
+
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h2>📋 Todo</h2>
+
+<input id="title" placeholder="任务标题">
+
+<input type="date" id="startDate">
+<input type="date" id="endDate">
+
+<select id="repeat">
+<option value="none">不重复</option>
+<option value="daily">每天</option>
+<option value="weekly">每周</option>
+<option value="yearly">每年</option>
+</select>
+
+<button onclick="addTask()">新增</button>
+
+<hr>
+
+<h3>今日待办</h3>
+
+<div id="today"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
